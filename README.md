@@ -1,4 +1,4 @@
-# Phishing Link Scanner (Short README)
+# Phishing Link Scanner (README)
 
 A small heuristic-based Python tool to triage suspicious URLs.  
 It scores links using simple rules (IP hosts, suspicious keywords, shorteners, redirects, etc.) and returns a verdict: **legitimate**, **suspicious**, or **phishing**.
